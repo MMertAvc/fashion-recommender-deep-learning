@@ -1,0 +1,12 @@
+images/
+imagesfull/
+images.zip
+model/images/
+uploads/
+upload_dir/
+temp.jpg
+.ipynb_checkpoints/
+__pycache__/
+myntradataset/
+*.pyc
+*.pyo
